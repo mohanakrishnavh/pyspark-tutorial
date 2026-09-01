@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
